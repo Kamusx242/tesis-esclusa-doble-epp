@@ -1,0 +1,18 @@
+# Librerías usadas directamente por los módulos de esta carpeta.
+# Versiones verificadas en el entorno real donde se ejecutaron las pruebas
+# (Python 3.12, venv de Objetivo_2).
+ultralytics==8.4.183
+opencv-contrib-python==5.0.0.93
+mediapipe==1.2.2
+PySide6==6.12.0
+numpy==2.5.4
+requests==2.34.2
+openpyxl==3.1.5
+
+# ultralytics instala PyTorch automáticamente como dependencia (no se
+# importa por nombre en estos módulos, pero es obligatorio para que YOLOv11
+# corra). La versión usada en las pruebas fue torch==2.11.0+cu128 (build con
+# soporte de GPU NVIDIA/CUDA). Si tu máquina no tiene GPU NVIDIA, "pip install
+# ultralytics" ya instala una versión de CPU que funciona igual, solo más
+# lenta. Para la build con CUDA, sigue las instrucciones oficiales de
+# https://pytorch.org/get-started/locally/ ANTES de instalar ultralytics.

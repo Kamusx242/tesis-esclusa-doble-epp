@@ -1,0 +1,6 @@
+# Librerías usadas directamente por estos scripts (preparación/balanceo de
+# dataset y verificación visual de clases). Se usaron dentro del mismo venv
+# de Objetivo_2, así que también requieren lo que ya pide
+# esclusa2_deteccion_epp/requirements.txt (opencv, numpy).
+pillow==13.0.0
+pyyaml==6.0.3
